@@ -1,0 +1,2 @@
+# Browser
+configuration for brave
